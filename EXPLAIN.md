@@ -37,7 +37,7 @@ text or JSON, plus an exit code
 | `checker.hpp` | Holds the rules in a `std::tuple` and gives each event to each rule. | No virtual calls: the compiler knows every rule type. Adding a rule is one line in a list. |
 | `report.hpp`, `report.cpp` | Prints findings and statistics as text or JSON. | JSON is written by hand; the tests contain a strict JSON checker so bad quoting would fail a test. |
 | `cli.hpp`, `cli.cpp`, `main.cpp` | The command line. | `run_cli` is a plain function taking streams, so tests can call it without starting a process. `main` is three lines. |
-| `tests/` | 77 doctest test cases. | Includes a round-trip test (5,000 random frames printed and parsed back) and a test that feeds 20,000 damaged lines and checks nothing crashes. |
+| `tests/` | 78 doctest test cases. | Includes a round-trip test (5,000 random frames printed and parsed back) and a test that feeds 20,000 damaged lines and checks nothing crashes. |
 | `bench/bench.cpp` | Timing of the parser, the parser with rules, and ring buffer vs `std::deque`. | Reports the CPU and compiler, takes the best of 5 runs, prints a checksum so the compiler cannot delete the work. |
 | `fuzz/fuzz_parse.cpp` | A libFuzzer target: random bytes go through the parser and every rule. | It aborts if the parser breaks its own promises (for example a classic frame with more than 8 bytes). |
 
