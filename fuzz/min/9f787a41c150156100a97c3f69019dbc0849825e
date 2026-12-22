@@ -1,0 +1,13 @@
+# canlite can_bus_demo: simulated bu100#0055000000000000
+(0.010302) can20 100#0155000000000000
+canlite can_bus_demo: simulated bus,  ms2c0
+(0.000252) can0 102#0055000000000000
+(7E0#1014222324252627
+(0.0300301CCCCCCCCCC
+(0.030990) can0 7E0#2128292A2B2C2D2E
+(0.031320) can+ 7E0#222F303132333435
+(0.031554) can0 7E8#1028624142434445
+(0.03179c0 ADDR 48 W ACK
+0.000i2c0 DATA 01jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj00000
+(00000001
+(0.030.524)000282

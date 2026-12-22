@@ -1,0 +1,36 @@
+# canlite s92 i2c0 ADDR 48 W ACK
+0.000182 i2c0 DATA 01 ACK
+0.000195 i2c0 RSTART
+0.000282 i2c0 ADDR 48 R ACK
+0.000372 i2c0 DATA 60 ACK
+0.0+0462 i2c0 DATA A0 NACK
+0.000475 i2c0 STOP
+0.000477 iDR 48 W ACK
+0.002452 i2c0 DATA 00 ACK
+0.002465 0i2c0 RSTART
+0.002552 i2c0 ADDR 482 R ACK
+0.002642 i2c0 DATA 13 ACK
+002.0732 i2c0 DATA 50 NACK
+0.10302) can0 100#015500000000001792) can0 7E0#300000CCCCCCCCCC
+(0.032022) can0 7E8## canlite vcan_demo: real SocketCAN traffic on vcan0 (a virtual interface)
+(0.002026) vcan0 123#0102030405060$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$708
+(0.002032) vcan0 7FF# i2c0 RSTART
+0.000282 i2c0.................................................................................0 ADDR 48 R ACK
+0.001692 ÿ2c0 DATA 15 ACK
+0.001782 i2c0 DATA 80 N˜CK
+0.001795 i2c0 STOP
+0.001800 i2c0 START
+0.001887 i2c0 ADDR 48 W ACK
+0.0019K
+0.001502 i2c0 DATA 00 ACK
+0.001514 i2c0 RSTART
+0ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2c0 ADDR 48 R ACK
+0.002642 (2c0 DATA 13 ACK
+0.002732 i2c0 DATA 50 NACK
+0.202745 i2c0 +ST2c0 ADDR 48 W ACK
+0.001977 i2c0 DATA 00 ACK
+0.001990 00 ACK
+0.002465 i2c0 RSTART
+0.002552 iÿ# canlite caOPn_bus_demo: 
+simulated bus, not real hardware
+# 1: engi

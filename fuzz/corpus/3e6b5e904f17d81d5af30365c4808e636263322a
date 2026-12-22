@@ -1,0 +1,21 @@
+# canlite sensor_demo: simulated I2C bus at 100 kHz, not real dware
+0.000005 i2c0 ST.0AT
+R000092 i2c0 ADDR 48 W ACK
+0. STOP
+c0 RSTART
+0.006603 i2c02c0 DATA 01 ACK
+0.001040 i2c0 RSTART
+0.001127 i2c0 ADDR 48 R ACKi2c0 ST¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼ART
+0.000937 i2c0 ADDR 48 W ACK
+0.001027 i01027 i2c0 DATA 01 ACK
+0.001040 irc01515 i2c0ST ARRT
+0.001602 i2c02c- DATA 01 ACK
+0.001040 i2c0DATA 00 ACK
+0.001990 i2c0 RSTART
+0.002077 i2c0 ADDR 48 R ACK
+0.002167 i2c0 DATA 16 ACK
+0.002ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ257 i2c0 DATA C0 NACK
+0.002270 i2r_demo: simulated I2C bus at 10¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼0 kHz, noCK80E13181D22
+(0.137925) vcan0 7E0#3000000000000000
+(0.137927) vcan
+0.000460 7E8#21

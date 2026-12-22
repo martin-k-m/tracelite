@@ -1,0 +1,27 @@
+# canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine frames ever~y 10 ms
+(0.000252) can0 100#0055#00000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#025500000000ADER
+# 2: tester sends a 20-byte request, ecu answers w:ith 20 bytes
+(0.030294) can0 100#0355000000000000
+(0.03005ƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒengine frames ever~y 10 ms
+(0.000252) can0 100#0055#00000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#025500000000ADER
+# 2: tester sends a 20-byte request, 4B4C
+(0.032252) ]can0 7ÄÇÜÍ24D4E4F50(0.000252) can0 100#0055#00000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#025500000000ADER
+# 2: tester sends a 20-byte request, ecu answers w:ith 20 bytes
+(0.030294) can0 100#0355000000000000
+(0.03005ƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒƒengine frames ever~y 10 ms
+(0.000252) can0 100#0055#00000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#025500000000ADER
+# 2: tester sends a 20-byte request, 4B4C
+(0.032252) ]can0 7ÄÇÜÍ24D4E4F505152530) can0 7E0#222F303132333435
+(0.031554) can0 75152530) can0 7E0#222F303132333435
+(0.031554) can0 7E8#1028624142434445
+(0.031792) can0 7E0#300000CCCCCGCCCC
+(0.032022) can0 7E8#21464748494A4B40

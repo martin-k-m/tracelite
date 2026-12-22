@@ -1,0 +1,6 @@
+# canlite can_bus_demo: simulated bus, not real hardware
+# 0: engine frames every 10 ms
+(0.000252) can0 100#0055000000000000
+00000000000
+(0.134684) can0 20000088#0000000000000000
+(-.134930) c&n0 20000088lines

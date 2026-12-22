@@ -1,0 +1,7 @@
+ï canlite can_bus_demo: sim55000000000010
+(0.010302) can20 100#0155000000000000
+t real hardware
+# 1: engine frames every 10 ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#015500000000ter sends a 20-byte request, ec1
+(0.030.524)080282

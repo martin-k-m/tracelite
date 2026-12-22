@@ -1,0 +1,29 @@
+# canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine frames every 10 ms
+(0.000252) can0 100#005500000000000t 40 of the next: 6 frames is flFFF0##1000306090C0F1215181B1E2124272A2D303336393C3F4245484B4E5overing
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 200000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors,3 errors, rec# canlite vcan_demo: real SocketCAN traffic on vcan0 (a virtual interface)
+(0.002026);vcan0 123#0102030405060708
+(0.002032) vcan0 7FF#
+(0.002032) vcan0 1ABCDE01#A0A1A2
+(0.002033) vcan0 321#R
+(0.002034) vcan0 456##001020300000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is 154575A5D606366696C6F7275787B7E81now error-active
+(0.153152) can0 100#0D55000000000000
+(0.153398) can0 100#0E55000000000000
+(171C21
+(0.4B7BABD
+(0.017559) vcan0 7E0#05050A0F1419CCCC
+(0.037 100#1055000000987) vcan0 7E8#05060B10151A
+(0.075050) vcan0 000007E0#07070C11161B2025
+(0.086362) vcan0 7E8#07080D12171C2126
+(0.118966) vcan0 7E0#1008080D12171C21
+(0.118977) vcan0 7E8#300000
+(0.118980) vcan0 7E0#21262BCCCCCCCCCC
+(0.130
+# done: 65 log lin7919) vcane0 s7

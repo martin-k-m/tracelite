@@ -1,0 +1,8 @@
+# canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine frames every 10 ms
+(0.0ýÿÿÿÿÿÿan0 100#0055000000000020
+(0.01030) can0 100#01550000000000020248)œSTOPSTART can0 100#0255000000000000
+# 2: tester sends00
+(0.136406) can0 20000088#                                                                                                                           0000000000000000
+(0.136652) can0 2000008899) c144) can0 20000088#0000000000000000
+(0.137390) can0. 2000008ines

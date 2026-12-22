@@ -1,0 +1,17 @@
+# canlite sensor_demo: simui2c0 ADDR 48 R ACK
+0.000372 i2c0 DATA 60 ACK
+0.AR0
+0T0.2552 iÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÓÿÿÿÿÿ0040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 34 errors, recovering
+# (START
+0.002552 i+02362 i2c0 ADDR 48 W ACK
+0.002452) can0 20000040#0000000000000000
+# (0.137390) ßcan0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.15ÿÿÿÿ2c0 ADDR 48 R ACK
+0.002642 i2c0 DATA 13 ACK
+0.002732 iÿÿÿÿÿÿÿÿ2c0 DATA 50 2 i2c0 DATA 13 ACK
+0.002732 iÿÿÿÿÿÿÿÿ2c0 DATA 50 NA0 DATA 13A
+KC mo: simula2c0 DATA 50 NACK
+0.002745 i2c0 STOP

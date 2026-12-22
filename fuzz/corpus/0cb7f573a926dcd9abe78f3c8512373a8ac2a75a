@@ -1,0 +1,9 @@
+# canlite can_busemo: simulated bus, not real ha# canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine frames every 10 ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 10œ‹œŒ  œœ0000000000
+(0.020248) can0 100#0255000000000000
+# 2: rdware
+# 1: engine frames every 10 ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#test0155020000088#0000000e

@@ -1,0 +1,9 @@
+# canlite can_bus_demo: simulated bus, not real hardwrames every 10 msrs with 40 bytes
+(0.030294) can0 100#0355000000000000
+(0.030524) can0 7E0#1014222324252627
+(0.030760) can0 7E8#300301CCCCCCCCCC
+(0.030991) can0 7E0vcan_demo: real SocketCAN tÿÿÿþraffic on vcan0 (a virtual interface)
+(0.002026) vcan0 123#0102030405060708
+(0.002032) vcan0 7FF#
+(0.002032) vcan0 1ABCDE00#1055000000000000
+#ådone: 65 log lines

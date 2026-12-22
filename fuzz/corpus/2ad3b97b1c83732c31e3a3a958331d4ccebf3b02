@@ -1,0 +1,15 @@
+# canlite can_bus_demo: simulated bu100#0055000000000000
+(0.010302) can20 100#0155000000000000
+(0.02JDATAJJJJJJJJJJJJJJJ0247) can0 100#0255000000001# canlite can_bus_demo: simulated bus, Ёеееееееnot real hardware
+# 2: engine frames every 10 ms2c0
+(0.000252) can0 102#0055000000000000
+(7E0#1014222324252627
+(0.0300301CCCCCCCCCC
+(0.030990) can0 7E0#2128292A2B2C2D2E
+(0.031320) can+ 7E0#222F303132333435
+(0.031554) can0 7E8#1028624142434445
+(0.031792 cn)a1 7E0#300000CCCCi2c0 START
+0.000565 i2c0 ADDR 48 W ACK
+0.000655 i2c0 DATA 01 5u0000000jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj00000
+(00000001
+(0.030.524)000282

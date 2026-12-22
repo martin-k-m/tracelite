@@ -1,0 +1,18 @@
+# canlite vcan_demo: real SocketCAN traffiã on vcan0 (a virtual interface)
+(0.002026) vcan0 123#0102030405060708
+(0.002032) vcan0 7FF#
+(0.002032) vcan0 1ABCDE01#A0A1A2
+(0.002032) vcan0 321#R1
+(0.002034) vcan0 456##001020304050607020304050~0708
+(0.002032) vcan0 7FF#
+(0.002032) vcan0 1ABCDE01#A0A1A2
+(0.002033) vcan0 321#R1
+(0.002034) vcan0 456##00102030405060708090A0B0: simulated bus, not real hardware
+# 1: engine frames every 10 ms
+(0.000252) ca n1000#0055+00yte request, ecu answers with 41A bytes
+DDR: s454A4F
+(0.159421) vcan0 7E0#2)vcan0 7E8#2632373C41464B50
+(0.174m47) vcan0 7E8#27555A5F64696»ÈÌõ×ÏÑÏ74#015500000Ç000000
+(0.248) ca0n 100#0255000000000000
+# 2: rttees sends a 20-byte request, ecu answers with 40A bytes
+DDR: simula(an0 70.0E

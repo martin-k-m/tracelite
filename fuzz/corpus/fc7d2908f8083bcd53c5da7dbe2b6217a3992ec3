@@ -1,0 +1,18 @@
+# canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine (0.002032) vcan0rs keep hit
+(0.002033) vcan0 321#R
+(0.002034) vcan0 456##ÿÿÿÿÿÿþ00102030405060708090A0B0C
+(0.0958) 0AA1(0A2
+0.002033) vcan0 321#R
+(0.002034) vcan0 456##ÿÿÿÿÿÿþ00102030405060708090A0B0C
+(0.002034) vŠan00A0B0C
+(0032) vcan0 7FF#
+(0.002032) vcan0rs keep hit
+(0.002033) vcan0 321#R
+(0.002034) vcan0 456##ÿÿÿÿÿÿþ00102030405060708090A0B0C
+(0.002034) vcan0 1FFFFFF0##1000306090C0F1215181B1E2184B4E515A2
+(0.002033) vcan0 321#R
+(0.002034) vcan0 456##ÿÿÿÿÿÿþ00102030405060708090A0B0C
+(0.002034) vŠan0 1FFFFFF0.002032) vcan0 7FF#
+(0.002032) vcan0rs keep hitting frame 0x100 1ABCDE01#A0A1A2
+(0 

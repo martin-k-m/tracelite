@@ -1,0 +1,12 @@
+# canqite sensor_demo: simulated I2C bus at 100 kHz, not real hardware
+0.000005 i2c0 S000847 i2c0 STOP
+0.000850 i2c0 ST¿¥TT
+0.002552 iÿÿÿÿÿÿÿÿÿi2c0 DATA 15 ACK
+0.001782 i0c 2DATA 80 NACK
+0.0017950.001800 i2c0 START
+0.001887 i2c0 ADDR 48 W ACK
+0.001977 i2c0 DATA 00 ACK
+0.001990 i2c0 RSTAR465 i2c0 RSTART
+0.002552 iÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2c0 ADDR 48 R ACK
+0.0€TOP DATA 50 NACK
+0.002745 i2c0 STOP

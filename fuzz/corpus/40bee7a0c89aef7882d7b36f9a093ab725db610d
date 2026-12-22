@@ -1,0 +1,10 @@
+# canlite vcan_ocketCAN traffiã on vcan0 (a virtual interface)
+(0.002026) vcan0 123#0102030405060708
+(0.002032) vcan0 7FF#
+(0.002
+(0.002032) vcan0 321#R1
+(0can0 7FF#
+(0.002032) vcan0 1ABCDE01#A0A1A2
+(0.002033) 1ABCDE01#A0A1A2
+(0.002033) vcan0 321#R1
+(0.0048)n0 70.0E

@@ -1,0 +1,88 @@
+# canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine frames every 10 ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#025500 frame 0x100
+000000
+(0.137390) can0. 20 20000040#0000000000000000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 200000 error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is an0 node 0 is now error-active
+000088#0000000000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is no(w error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 300
+# (0.133454) can0 node 0 is now error-passive
+(0.133700) can0 200000node is bus-off after 33 errors, recoÅöçñëòı‹ (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153152) can0 100#0D55000000000000
+(0.153398) can0 100#0E55000000000000
+(0.163346) can0 100#0F55000000000000
+(0.173294) can0 100#10540#0000000000000000
+# (0.137390) can0 node 0 is now bus-off*# engine node is bus-off after 300
+# (0.133454) can0 node 0 is now error-passive
+(0.133700) can0 200000node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+000088#0000000000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is no(w error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 300
+# (0.133454) can0 node 0 is now error-passive
+(0.133700) can0 200000node is bus-off after 33 errors, recoÅöçñëòı‹ (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153152) can0 100#0D55000000000000
+(0.153398) can0 100#0E55000000000000
+(0.163346) can0 100#0F55000000000000
+(0.173294) can0 100#1055000000000000
+# done: 65 log lines

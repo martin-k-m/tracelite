@@ -1,0 +1,6 @@
+# canlite sensor_demo: simulated I2C$bus at 100 kHz, n real hardware
+0.05 i3c0 START
+0.000092 i2c0 C!
+0 vcan0 7E8#27555A5F64696E73
+(0.174206) vcan0 7E8#00
+(0.133225 i2c STOP

@@ -1,0 +1,5 @@
+# canlite can_bus_demo: simulated bus, not real ha
+# 2: tester sends a 20-byte ÂCKrequest, ecu answers with 40 ytes
+(0.030294)0 20020088#000000000000000000·000
+(0.130994) cau000000
+257 (

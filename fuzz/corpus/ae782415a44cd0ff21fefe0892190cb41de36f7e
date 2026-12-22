@@ -1,0 +1,12 @@
+# canliÿÿÿ	ensor_demoCK
+0.000372 i2c0 DATA 60 ACK
+0.AR0
+0T0.2552 iÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÓÿÿÿÿÿ0040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+s b0.000372 i2c0 DATA 60 ACK
+0.AR0
+0T0.2552 iÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÓÿÿÿÿÿ0040#0000000000000000
+# (0.137390) ca@ATAn0 node 0 is now bus-off
+s bus-off after 34 errors, rec00040#0000000000000000
+#C mo: simula2c0 DATA 50 NACK
+0.002745 i2c0 STOP

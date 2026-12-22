@@ -1,0 +1,11 @@
+# canlit e vcan_demo: real SocketCAN traffic on vcan0 (a virtual interface)
+(0.002026) vcan0  123#0102030405060708
+(0.002032) vcan0 7FF#
+(0.00203 real hardware
+# 1: engine fr2030405060708090A0B0C
+(1.002034) vcan0 1FFFFFF0#04020000000000
+(0.409668) vcan0 7E8#2DEFF4F9FE03080D
+(6240.159) vcan0bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbúbbbbbbbbbbbbbbbbbbbbbbbr 7E8#2E12171C21262B30
+(0.414808) vca#2F353A3F44494E53
+(0.4169 vcan0 E8#2F353A3F44494E53
+(0.159418)0.4 16v

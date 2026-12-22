@@ -1,0 +1,17 @@
+# canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine(frames every 10 ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#01550000000000001 canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine frames ev‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡‡ery 10 ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#0255000000000000
+# 2: tester sends a 20-byte request, ecu answers with 40 bytes
+(0.030294) can0 100#0355000000000000@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBF303132333435
+(0.031554) can0 7E8#1ry 10 ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#0255000000000000
+# 2: tester sends a 20-byquest, ecu answers with 40 bytes
+(0.030094) can0 100#03550interface000000000000)
+(00

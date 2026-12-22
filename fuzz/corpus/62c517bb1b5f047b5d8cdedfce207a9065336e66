@@ -1,0 +1,17 @@
+# canlite sensor_demo: simulated I2C bus at 100 kHz, not real hardware
+0.000005 i2c0 START
+0.00#0855000000000000
+# tester got 40 response bytes, first byte 62
+# 3: bit 40 of the next 3 frames is flipped on the wire
+(0.090328) can0 DR 48 W ACK
+0.002452 i2c0 DATA 00 ACK
+0=002465 i2c0 RSTART
+0.002552 iÿÿÿÿÿÿÿÿÿÿ÷ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿc1 STOP
+0.002275 i2c0 START
+0.002362 iSi2c0DDR 48 W ACK
+0.002452 i2c0 DATA 00 ACK
+0.002465 i2c0 RSTART
+0.002552 iÿÿÿÿÿÿÿÿÿÿÿ1ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ4c0 ADDR 48 R ACK
+0.002642 i2c0 DATA 13 ACK
+0.002732 i2c0 DATA 50 NACK
+0.002745 i2c0 S2745 i2c0 STOP

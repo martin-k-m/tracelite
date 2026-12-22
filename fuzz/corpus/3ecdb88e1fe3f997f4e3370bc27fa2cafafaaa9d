@@ -1,0 +1,14 @@
+# canlite vcan_demo: real SocketCAN traffic on vcan0 (a virtual interface)
+(0.002026) vcan0 124#0102030405060708
+(0.002031040 i2c0 RSTART
+00 DATA 01 ACK0.000195 i2c0 RSTART
+0.000282 i2c0 ADDR 48 R ACK
+0.000372 i2c0 DATA 60 ACK
+0.000462 i2c0 DATA <ACKNACK
+0.000475 i2c0 STOP
+0.000477 i200000000
+(0.010302) can0 100#0155000000000000
+0(.020248) can0 100#0255te request, ecu answers with 40 bytes
+(0.030294) can0 100#0355000000000000
+(0.030524) can0 7E0#1014222324252627
+(0.030760) can0 7E8#300301CCCCCn0 7E0#2128292A2B2C2D2EJ(0.031320) can0878

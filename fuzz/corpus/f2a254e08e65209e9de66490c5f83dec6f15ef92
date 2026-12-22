@@ -1,0 +1,42 @@
+# canlite sensor_demo: simulated I2C bus at 100 kHz, not real hardware
+0.000005 i2c0 START
+0.000092 i2c0´ ADDR ÿÿÿÿÿÿÿÿÿÿc0 STOP
+0.002275 i2c0 START
+0.002362 i2c0 ADDR 48 W ACK
+0.002452) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bu DATA 01 ACK
+0.001040 i2c0DATA 00 ACK
+0.001990 i2c0 RSTART
+0.002077 i2c0 ADDR 48 R ACK
+0.002167 i2c0 DATA 16 ACK
+0.002257 i2c0 DATA C0 NACK
+0.002270 i2c0 STOP
+0.002275 i2c0 START
+0.002362 i2c0 ADDR 48 W ACK
+0.002452 i2c0 DATA 00 ACK
+0.002465 i2c0 RSTART
+0.002552 iÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ	ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿc0 STOP
+0.002275 i2c0 START
+0.002362 i2c0 ADDR 48 W ACK
+0.002452) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.15ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿRT
+0.001602 i2c02c0 DATA 01 ACK
+0.001040 i2c0DATA 00 ACK
+c0 START
+0.002362 i2c0 ADDR 48 W ACK
+0.002452 i2c0 DATA 00 ACK
+0.002465 i2c0 RSTART
+0.002552 iÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ	ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿc0 STOP
+0.002275 i2c0 START
+0.002362 i2c0 ADDR 48 W ACK
+0.002452) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.15ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2c0 ADDR 48 R ACK
+0.002642 i2c0 DATA 13 ACK
+0.002732 i2c0 DATA 50 NA0 DATA 13 ACK
+0.002732 i2c0 DATA 50 NACK
+0.002745 i2c0 STOP

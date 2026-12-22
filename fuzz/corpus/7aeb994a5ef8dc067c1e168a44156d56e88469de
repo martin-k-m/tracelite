@@ -1,0 +1,5 @@
+# i2c.Ðß»ÁTA A0 NACK
+01320 i2c0 STOP
+0.001325 i2c0 START
+0.001412 i2c0 ADDR 48 W ACK
+0# canl log lines

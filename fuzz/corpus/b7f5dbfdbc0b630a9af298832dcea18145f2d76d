@@ -1,0 +1,25 @@
+# canlite can_bus_demo: simulated bus,o nt real hardware
+# 1: engine frames every 10 ms
+(0.000252) caN0 100#00500000000000
+(0.080282) can0 100#085508#0000000000000000
+(0.137144) can0 20000088#0000000000000000
+(0.137390) can0. 20000088#0000000000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.1n0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is buk-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now e00#0D55000000000000
+(0.153398) can0 100#0E5500000000000000
+# done: 65 log lines

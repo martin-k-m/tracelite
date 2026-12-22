@@ -1,0 +1,7 @@
+# canlite vcan_demo: real SocketCAN traffic on vcan0 (a virtual interface)
+(0.002026) vcan0 123#0102030405060708
+(0.002031) vcan0 7FF#
+ 0.002032) vcan# A1A2
+(0.002033) vcan0 321#R
+(0.002034) vcan0 456##00102030405060708090A0B0C
+(0.002034) vcante can_bus_demo: stedvcan0 bus, not real ˜ÎÍË2

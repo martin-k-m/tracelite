@@ -1,0 +1,84 @@
+# canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine frames every 10 es
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#0255000000000000
+# 2: tester sends a 20-byte request, ecu answers wit°ﬂÀœﬂùÜães
+(0.030294) can0 100#0355000000000000
+(0.030524) can0 7E0#1014222324252627
+(0.030760) can0 7E8#300301CCCCCCCCCC
+(0.030990) can0 7E0#212m8292A2B2C2D2E
+(0.031320) can0 7E0#222F303132333435
+(0.031554) can0 7E8#1028624142434445
+(0.031792) can0 7E000000000000000
+(0. node 0 is now error-passive
+(0.133700) can0 20000# canlite sensor_demo: simulated I2C bus at 100 kHz, not real hardware
+0.000005 i2c0 START
+0 i2c0 DATA 60 ACK
+0.000462 i2c0 DATA A0 NACK
+0.000475 i2c0 STOP
+0.000477 i2c0 START
+0.000565 i2c0 ADDR 48 W ACK
+0.000655 i2c0 DATA 00 ACK
+0.000745 i2c0 DATA 60 ACK
+0.000835 i2c0 DATA A0 ACK
+0.000847 i2c0 STOP
+0.000850 i2c0 START
+mulated bus, not real hardware
+# 1: engine frames every 10 ms
+(0.000252) can0 100#0# canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine frames every 10 ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#0255000000000000
+# 2: tester sends a 20-byte request, ecu answers with 40 bytes
+(0.030294) can0 100#0355000000000000@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+(0.030524) can0 7E0#1014222324252627
+(0.030760) can0 7E8#300301CCCCCCCCCC
+(0.030990) can0 7E0#2128292A2B2C2D2EJ(0.031320) can0 7E0#222F303132333435
+(0.031554) can0 7E8#1ry 10 ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#0255000000000000
+# 2: tester sends a 20-byte request, ecu answers with 40 bytes
+(0.030294F303132333435
+(0.031554) can0 7E8#1028624142434445
+(0.031792) can0 7E000000000000000
+(0. node 0 is now error-passive
+(0.133700) canware
+0.000005 i2c0 START
+0.000092 i2c0 ADDR 48 W ACK
+0.000182 i2c0 DATA 01 ACK
+0.000195 i2c0 RSTART
+0.000282 i2c0 ADDR 48 R ACK
+0.000372 i2c0 DATA 60 ACK
+0.000662 i2c0 DATA A0 NACK
+0.000475 i2c0 STOP
+0.000477 i2c0 START
+0.000565 i2c0 ADDR 48 W ACK
+0.000655 i2c0 DATA 00 ACK
+0.000745 i2c0 DATA 60 ACK
+0.000835 i2c0 DATA A0 ACK
+0.000847 i2c0 STOP
+0.000850 i2c0 START
+mulated bus, not real hardware
+# 1: engine frames every 10 ms
+(0.000252) can0 100#0# canlite can_bus_demo: simulated bus, not real hardware
+# 1: engine frames every 10 ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#0255000000000000
+# 2: tester sends a 20-byte request, ecu answers wi# canlite can_bus_demo: simulated bus, not real hardware
+# 1: eng ms
+(0.000252) can0 100#0055000000000000
+(0.010302) can0 100#0155000000000000
+(0.020248) can0 100#0255000000000000
+# 2: tester sends a 20-byte request, ecu answers with 40 bytes
+(0
+(0.030760) can0 7E8#300301CCCCCCCCCC
+(0.030990) can0 7E0#2128t292A2B2C2D2EJ(0.031320) can0 7E0#222F303132333435
+(0.031554) can0 7E8#1028624142434445
+(0.031792) can0 7E0#300000CCCCCCCCCC
+(0.032022) can0 7E8#21464748494A4B4C
+(0.032252) can0 7h 40 bytes
+(0.030294) can0 100#0355000000000000@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@E8#224D4E4@@@F50

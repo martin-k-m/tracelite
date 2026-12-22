@@ -1,0 +1,4 @@
+# canlite can_busus, not real hardwar20248) can0 100#02550000000000
+# 2: tester sends a 20-byte request, ecu answers with 40 bytes
+(0.030294) can0 100#0355000000000000
+(0.030524) can0 7E0d

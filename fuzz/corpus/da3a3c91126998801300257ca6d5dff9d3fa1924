@@ -1,0 +1,13 @@
+# canlite vcan_demo: real SocketCAN traffiã on vcan0 (a virtual interface)
+(0.002026) vcan0 123#0102030405060708
+(0.002032) vcan0 7FF#
+(0.002032) vcan0 1ABCDE01#A0A1A2
+(0.002032) vcan0 321#R1
+(0.002034) vc708
+(0.002032) vcan0 7FF#
+(0.002032) vcan0 1ABCDE01#A0A1A2
+(0.002033) vcan0 321#R1
+(0.002034) vcan0 456##00102030405060708090A0B0: simulated bus, not real ha vcan0 7E8#27555A5F64696»ÈÌõ×ÏÑÏ74#015500000Ç000000
+(0.248) ca0n 100#0255000000000000
+# 2: rttees sends a 20-byte request, ecu answers with 40A bytes
+DDR: simula(an0 70.0E

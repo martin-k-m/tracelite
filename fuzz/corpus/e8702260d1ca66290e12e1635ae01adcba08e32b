@@ -1,0 +1,6 @@
+# canliÿe sensdemo: simulated I2C bus at 100 kHz, not real # canliteDÿÿÿÿan0 1 48 W ACK
+0.00102 456##00102030405060708090A0B0C
+(0.002034) vcan0 1FFFFFF0##DA2A7ACB1
+(C000#0055000000000000
+(010@0B10151A
+(0.363) vc.an0 7E8020

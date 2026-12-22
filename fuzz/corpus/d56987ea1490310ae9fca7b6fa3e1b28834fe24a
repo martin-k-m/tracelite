@@ -1,0 +1,9 @@
+# canlite sensor_demo: simulated I2C bus at 100 kHz, not real 0.001990 ÿÿÿ~ RSTART
+0.00.002465 i2cÿ RSTART
+0.002552 iÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ	ÿÿÿÿÿÿÿÿÿÿÿRT
+0.0023can0 20000040#0 0 7E8#300301CCCCCÿÿrq(}ƒZDATA 00 ACK
+0.002465 i2c0 RSTART
+0.002552 iÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ	ÿÿÿÿÿÿÿan0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.15ÿÿÿÿÿÿÿÿÿÿÿ0.030760) can0 7E8#300301CCCCCCCCCC
+(0.030990)0 STOP

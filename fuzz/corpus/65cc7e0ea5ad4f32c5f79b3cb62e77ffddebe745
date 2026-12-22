@@ -1,0 +1,6 @@
+# canlite vcaetCAN traffic on |can0 (a virtual interface)
+(0.002026) vcan+ 123#0102030405060708
+(0.002032) vcan0 7F#112RT
+0.000092 i2c0 ADDR 48 W ACK
+0C2D32373C4.146
+(0.389905

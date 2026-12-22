@@ -1,0 +1,50 @@
+# canlite can_bus_demo: simulated bus, not re00#0155000000000000
+(0.020248) can0 100#025500 frame 0x100
+000000
+(0.137390) can0. 20 20000040#0000000000000000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 node 0 is0000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+000088#0000000000000000
+(0.137390) can0 20000040#000000 can0 20000040<<<<<<#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 300
+# (0.133454) can0 node 0 is now error-passive
+(0.133700) can0 200000node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+000088#0000000000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 33 e0000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is now bus-off
+# engine node is bus-off after 300
+# (0.133454) nac0 node 0 is now error-passive
+(0.133700) can0 200000node is bus-off after 33 errors, recovering
+# (0.152906) can0 node 0 is now error-active
+(0.153000000000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 node 0 is0000
+(0.137390) can0 20000040#0000000000000000
+# (0.137390) can0 nod5 log lines
