@@ -1,12 +1,12 @@
 # EXPLAIN: tracelite in plain words
 
-This file is for Martin Muskov, so every part of the project can be explained and defended without notes. Claude Code (an AI assistant) wrote the code under Martin's direction. The goal of this file is that you can open any file, say what it is for, and answer "why did you do it that way?" honestly.
+How tracelite works, in plain words. Claude Code (an AI assistant) wrote the code under Martin Muskov's direction.
 
 ## The one-minute version
 
 CAN and I2C are two ways small chips talk to each other (cars use CAN, sensors on a board use I2C). When something goes wrong, engineers record a log: one text line per message. tracelite reads such a log, turns each line into a typed object (an "event"), and checks the events against rules: "this message should come every 10 ms", "nobody answered this address", "too many error frames in a row".
 
-It reads text files only. It was never connected to a real bus. The logs it was tested on come from my own simulator (canlite), a Linux virtual CAN interface, and one trace I wrote by hand.
+It reads text files only. It was never connected to a real bus. The logs it was tested on come from the simulator in canlite (canlite), a Linux virtual CAN interface, and one trace written by hand.
 
 ## The picture
 
@@ -25,7 +25,7 @@ text or JSON, plus an exit code
 
 ## File by file
 
-| File | What it is for | One thing to be able to say |
+| File | What it is for | Worth knowing |
 |---|---|---|
 | `events.hpp`, `events.cpp` | The event types: a CAN frame, a CAN error frame, a note that a node changed state, an I2C event. `Event` is a `std::variant` of those four. | A variant holds exactly one of a fixed list of types. The compiler knows the list, so there are no base classes and no allocation. |
 | `result.hpp` | `Result<T>`: a value or a `ParseError`. | C++20 has no `std::expected`, so this is a small copy of the idea. Errors are returned, not thrown, so one bad line cannot stop the run. |
@@ -52,7 +52,7 @@ text or JSON, plus an exit code
 - **`i2c-protocol`**: a data byte with no START, an empty START/STOP pair, a log that ends inside a transaction.
 - **`i2c-timing`**: bytes closer together than 9 clocks at 400 kHz allow (the limit is an option), and a byte much slower than the typical one, which hints at clock stretching.
 
-## Words you might be asked about
+## Words used
 
 - **CAN error frame / bus-off.** A CAN node counts its own errors. Too many and it goes "error-passive", then "bus-off", where it stops sending until it recovers. canlite simulates this; Linux reports it as special frames whose id has the top bits set (`0x20000000` and a class).
 - **ACK / NACK in I2C.** After each byte, the receiver pulls the line low (ACK) to say "got it". Staying high is a NACK. A NACK on the address byte means no device lives at that address.
@@ -62,15 +62,7 @@ text or JSON, plus an exit code
 - **Concepts.** A named requirement on a template type. `Rule` and `RingItem` say what a type must offer, and the compiler gives a short error if it does not.
 - **Why `-Werror` and sanitizers?** Warnings become errors so none are left to rot. AddressSanitizer finds memory mistakes and UBSan finds undefined behaviour while the tests run.
 
-## How to answer honestly
-
-- "Did you test it on a real car or board?" No. Only simulated and hand-made logs. The README and LIMITS.md say so.
-- "How do you know the rules are right?" They match the written definitions and the tests check each one on small examples. They have not been compared with real captures, and `can-duplicate-id` in particular would need real data to tune.
-- "Is 3 M lines per second good?" It is fine for log files. The figure is for synthetic lines on one laptop and is not a claim about any other machine.
-- "Did AI write this?" Yes, Claude Code wrote it with direction and review, and the README says so. What you can show is that you understand it, which is what this file is for.
-- "What would you do next?" Run it on a real candump capture and tune the rules, add a DBC file reader so ids get names, and add SocketCAN live input. None of those is done.
-
-## Try it yourself in ten minutes
+## Try it
 
 1. Build and run the tests (commands in the README).
 2. `build/tracelite check --period 0x100:10ms tests/data/canlite-bus-demo.log`. Find the bus-off line and the "late" line. Open the log and find the same moment.
