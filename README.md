@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [mkm-can/tracelite](https://github.com/martin-k-m/mkm-can/tree/main/tracelite). This copy is kept so old links still work.
+
 # tracelite
 
 A small C++20 tool that reads CAN and I2C trace logs, turns every line into a typed event, and checks the events against timing and protocol rules: message rate, late or missing messages, missing ACK, error storms, bus-off, duplicate ids. With a DBC file it also decodes the signals in the CAN frames and reports values outside their limits.
