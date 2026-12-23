@@ -6,6 +6,8 @@ How tracelite works, in plain words. Claude Code (an AI assistant) wrote the cod
 
 CAN and I2C are two ways small chips talk to each other (cars use CAN, sensors on a board use I2C). When something goes wrong, engineers record a log: one text line per message. tracelite reads such a log, turns each line into a typed object (an "event"), and checks the events against rules: "this message should come every 10 ms", "nobody answered this address", "too many error frames in a row".
 
+It can also read a DBC file (the usual description of which bits of which CAN message mean what) and print the signal values in a log, such as "battery voltage = 24.6 V", with a finding when a value is outside its limits.
+
 It reads text files only. It was never connected to a real bus. The logs it was tested on come from the simulator in canlite (canlite), a Linux virtual CAN interface, and one trace written by hand.
 
 ## The picture
@@ -35,11 +37,15 @@ text or JSON, plus an exit code
 | `rules.hpp`, `rules.cpp` | The checks (below). | A rule is anything with a `name`, `on_event` and `finish` (a C++20 concept called `Rule`). No base class. |
 | `stats.hpp`, `stats.cpp` | Counts and timing per CAN id and per I2C address. | Uses Welford's method for mean and spread: one pass, no stored samples, and it stays accurate. |
 | `checker.hpp` | Holds the rules in a `std::tuple` and gives each event to each rule. | No virtual calls: the compiler knows every rule type. Adding a rule is one line in a list. |
-| `report.hpp`, `report.cpp` | Prints findings and statistics as text or JSON. | JSON is written by hand; the tests contain a strict JSON checker so bad quoting would fail a test. |
+| `dbc.hpp`, `dbc.cpp` | Reads a DBC file: the `BO_` (message) and `SG_` (signal) lines. | A small hand-written parser that reads each line left to right. Bad input gives a line number and a reason. |
+| `decode.hpp`, `decode.cpp` | Takes the bytes of a frame and produces signal values and findings. | `extract_raw` is about 20 lines: collect the bits one at a time, then sign extend. |
+| `report.hpp`, `report.cpp` | Prints findings, statistics and decoded values as text or JSON. | JSON is written by hand; the tests contain a strict JSON checker so bad quoting would fail a test. |
 | `cli.hpp`, `cli.cpp`, `main.cpp` | The command line. | `run_cli` is a plain function taking streams, so tests can call it without starting a process. `main` is three lines. |
-| `tests/` | 95 doctest test cases. | Includes a round-trip test (5,000 random frames printed and parsed back) and a test that feeds 20,000 damaged lines and checks nothing crashes. |
+| `tests/` | 113 doctest test cases. | Includes a round-trip test (5,000 random frames printed and parsed back) and a test that feeds 20,000 damaged lines and checks nothing crashes. |
 | `bench/bench.cpp` | Timing of the parser, the parser with rules, and ring buffer vs `std::deque`. | Reports the CPU and compiler, takes the best of 5 runs, prints a checksum so the compiler cannot delete the work. |
 | `fuzz/fuzz_parse.cpp` | A libFuzzer target: random bytes go through the parser and every rule. | It aborts if the parser breaks its own promises (for example a classic frame with more than 8 bytes). |
+| `fuzz/fuzz_dbc.cpp` | The same for the DBC reader: random bytes are offered as a DBC file. | Whatever loads is then decoded from a frame of exactly the message's size, so a read past the end is caught. |
+| `scripts/cantools_compare.py` | Compares our decoding with the Python library cantools on random DBC files and frames. | The reference shares no code with us, and planted bugs show the comparison can fail. |
 
 ## The rules, one by one
 
@@ -62,6 +68,37 @@ text or JSON, plus an exit code
 - **Concepts.** A named requirement on a template type. `Rule` and `RingItem` say what a type must offer, and the compiler gives a short error if it does not.
 - **Why `-Werror` and sanitizers?** Warnings become errors so none are left to rot. AddressSanitizer finds memory mistakes and UBSan finds undefined behaviour while the tests run.
 
+## Decoding signals with a DBC file
+
+A CAN frame is an id and up to 8 bytes (64 for CAN FD). The bytes mean nothing by themselves. A **DBC file** says what they mean:
+
+```
+BO_ 513 BatteryStatus: 6 Power
+ SG_ PackVoltage : 7|16@0+ (0.001,0) [19.8|25.2] "V" Computer
+```
+
+Message 513 (0x201) is 6 bytes long. `PackVoltage` starts at bit 7, is 16 bits long, `@0` means Motorola (big endian) and `+` means unsigned. The physical value is `raw * 0.001 + 0`, its limits are 19.8 to 25.2 and its unit is volts.
+
+**Bit numbers.** Bit `n` is bit `n % 8` of byte `n / 8`. So bit 0 is the lowest bit of byte 0, bit 7 the highest bit of byte 0, and bit 8 the lowest bit of byte 1.
+
+**Intel (`@1`, little endian).** The start bit is the signal's lowest bit. Take bits `start`, `start + 1`, `start + 2` and so on.
+
+**Motorola (`@0`, big endian).** The start bit is the signal's highest bit. Go down inside the byte (7, 6, ... 0), then jump to bit 7 of the next byte. From bit 0 of one byte to bit 7 of the next is `+15` in bit numbers.
+
+**Worked example.** Frame `201#60180334A200`. `PackVoltage` starts at bit 7, so it is all of byte 0 and then all of byte 1: `0x6018` = 24600. Times 0.001 is 24.6 V.
+
+**Signed values** use two's complement. If the top bit of the signal is 1, fill every higher bit of the 64-bit number with 1. A 12-bit `0x800` becomes -2048.
+
+### Choices in the decoder
+
+- **Range check tolerance.** Floating point cannot store 0.1 exactly, so `3 * 0.1` is `0.30000000000000004`, which is "above" a maximum of 0.3. Values only move in steps of the factor, so a value has to pass a limit by more than a thousandth of a step before it is reported.
+- **Short frames.** The signals that are completely inside the frame are decoded, the others are left out, and there is one warning per message. Reading past the end would give bytes that were never sent.
+- **Multiplexed and floating point signals are refused.** Decoding them as plain integers would give numbers that look reasonable and are wrong. An error with the line number is safer.
+- **Sign extension.** Bit `n - 1` of an n-bit value is its sign. If it is set, the number is OR-ed with all ones shifted left by `n`. The 64-bit case is skipped: there is nothing above bit 63, and shifting a 64-bit number by 64 is undefined behaviour in C++.
+- **Raw and physical value.** The raw value is a `uint64_t` and is exact for every length. The physical value needs a fraction, so it is a `double`, which holds whole numbers exactly only up to 2^53. For longer signals the printed value is rounded and the `raw` field in the JSON output is the exact one.
+- **Broken DBC files.** Errors are returned as values with a line number, not thrown. A test damages the example file 20,000 times at random and a libFuzzer target feeds random bytes, both under AddressSanitizer and UBSan, which stop on a read outside a buffer. That is evidence, not a proof.
+- **The check against cantools.** tracelite's output is compared with the cantools library, which shares no code with it, on random DBC files and frames. Then two bugs are planted on purpose and the comparison has to report them. This shows that the two agree on these inputs. It does not show that either matches a particular vehicle.
+
 ## Try it
 
 1. Build and run the tests (commands in the README).
@@ -69,3 +106,5 @@ text or JSON, plus an exit code
 3. `build/tracelite check examples/i2c-faults.trace`. Open the file and match each finding to the line that causes it.
 4. Edit `examples/i2c-faults.trace`: change a `NACK` to `ACK`, run again, and see the finding disappear.
 5. Open `include/tracelite/rules.hpp`, find `CanPeriodRule`, then `src/rules.cpp`, and read `CanPeriodRule::on_event`. It is about 30 lines.
+6. `build/tracelite decode --dbc examples/rover.dbc examples/rover.log`. Find the three values marked `<-- outside`. Decode the first `BatteryStatus` frame by hand and check it against the output.
+7. In `examples/rover.dbc`, change `PackVoltage`'s minimum from 19.8 to 19.0 and run it again.
